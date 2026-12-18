@@ -1,0 +1,22 @@
+{
+  "schemaVersion": 1,
+  "id": "clienttetris",
+  "version": "${version}",
+  "name": "ClientTetris",
+  "description": "Adds a full implementation of Tetris to Minecraft. Type /tetris to play.",
+  "authors": ["YOUR NAME HERE"],
+  "contact": {},
+  "license": "MIT",
+  "environment": "client",
+  "entrypoints": {
+    "client": [
+      "clienttetris.client.ClientTetris"
+    ]
+  },
+  "depends": {
+    "fabricloader": ">=0.18.2",
+    "minecraft": "~1.21.11",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}
